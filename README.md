@@ -1,3 +1,5 @@
+**I've moved to [@Satyam-Trivedi-ZS](https://github.com/Satyam-Trivedi-ZS). This account is no longer active.**
+
 <br clear="both">
 
 <h1 align="center">Hi, I'm Satyam Trivedi</h1>
